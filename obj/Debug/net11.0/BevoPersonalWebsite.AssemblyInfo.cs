@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BevoPersonalWebsite")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5abe3603a09260118674b0caef0915f2cb98f0b0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+75ac77de26431a3dda88bc1e0943f226688a47c6")]
 [assembly: System.Reflection.AssemblyProductAttribute("BevoPersonalWebsite")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BevoPersonalWebsite")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
